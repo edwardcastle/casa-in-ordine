@@ -1,0 +1,10 @@
+Photo and logo: Casa in Ordine.
+Music and sound effects: original, written in mix.py.
+Instruments
+  Nylon guitar: FreePats project (CC0 1.0), freepats.zenvoid.org
+  Double bass: Karoryfer Samples, Sneakybass (CC0 1.0)
+  Marimba: Versilian Community Sample Library, VCSL (CC0 1.0)
+Fonts: Caveat, Montserrat (SIL Open Font License 1.1), github.com/google/fonts
+Style guide, sampler and foley tools: Lemo-Opuscar (code MIT), github.com/lemomo-ai/lemo-opuscar
+Renderer: HyperFrames, github.com/heygen-com/hyperframes
+Animation clock: GSAP (GreenSock standard licence), gsap.com

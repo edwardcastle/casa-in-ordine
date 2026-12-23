@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=1080, height=1920" />
+<title>Il filo — Casa in Ordine, preventivo gratuito</title>
+<script src="assets/gsap.min.js"></script>
+<style>
+@font-face { font-family: "Caveat"; src: url("assets/fonts/Caveat.ttf") format("truetype"); font-weight: 400 700; }
+@font-face { font-family: "Montserrat"; src: url("assets/fonts/Montserrat.ttf") format("truetype"); font-weight: 100 900; }
+:root { --green: #006633; --ink: #26211D; --paper: #F8F4EB; --tan: #DAD0BC; }
+* { margin: 0; padding: 0; box-sizing: border-box; }
+html, body { width: 1080px; height: 1920px; overflow: hidden; background: var(--paper); }
+#root { position: relative; width: 1080px; height: 1920px; overflow: hidden; font-family: "Montserrat"; color: var(--ink); }
+#ink, #photo, #phone { position: absolute; left: 0; top: 0; }
+.w { position: absolute; left: 70px; width: 940px; text-align: center; font-family: "Caveat"; font-weight: 700; line-height: .92; color: var(--ink); }
+.g { color: var(--green); }
+#photo { width: 660px; height: 880px; overflow: hidden; transform-origin: 0 0; }
+#pic { width: 660px; height: 919px; display: block; transform-origin: 50% 30%; }
+#phone { width: 580px; height: 1160px; transform-origin: 0 0; padding: 62px 40px; background: #FFFDF8; border-radius: 74px; overflow: hidden; }
+#head { display: flex; justify-content: space-between; align-items: baseline; }
+#head b { font-size: 28px; font-weight: 700; color: var(--green); }
+#head span { font-size: 23px; font-weight: 500; color: #6B645A; }
+#track { margin-top: 20px; height: 8px; border-radius: 4px; background: #E8E1D3; }
+#bar { height: 8px; border-radius: 4px; background: var(--green); width: 0; }
+.s { position: absolute; left: 40px; top: 170px; width: 500px; }
+.s h2 { font-size: 43px; line-height: 1.16; font-weight: 700; letter-spacing: -.01em; margin-bottom: 34px; }
+#grid { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; }
+.o { position: relative; border: 3px solid var(--tan); border-radius: 26px; background: #fff; font-weight: 600; font-size: 30px; }
+#grid .o { height: 212px; display: flex; flex-direction: column; justify-content: space-between; padding: 26px 24px 22px; line-height: 1.15; }
+.ico { width: 64px; height: 64px; color: var(--green); }
+#s2 .o { padding: 46px 32px; margin-bottom: 22px; font-size: 34px; line-height: 1.25; }
+.o small { display: block; font-size: 25px; font-weight: 500; color: #6B645A; margin-top: 4px; }
+.o.on { border-color: var(--green); background: #E6F0E9; color: var(--green); }
+.ring { position: absolute; left: 50%; top: 50%; width: 110px; height: 110px; border-radius: 50%; background: rgba(0,102,51,.28); opacity: 0; }
+#s3 { text-align: center; }
+#s3 h2 { font-size: 34px; font-weight: 600; margin: 34px 0 10px; }
+#price { font-size: 178px; font-weight: 700; color: var(--green); letter-spacing: -.04em; line-height: 1.1; font-variant-numeric: tabular-nums; }
+#price i { font-style: normal; font-size: 84px; font-weight: 500; margin-right: 10px; vertical-align: 38px; }
+#d1 { margin-top: 24px; background: #F4F1EA; border-radius: 26px; padding: 28px; font-size: 26px; line-height: 1.4; font-weight: 500; }
+#d1 b { display: block; font-size: 28px; }
+#d2 { margin-top: 22px; background: var(--green); color: #fff; border-radius: 26px; padding: 30px 26px; font-size: 32px; line-height: 1.25; font-weight: 600; }
+#logo { position: absolute; left: 110px; top: 330px; width: 860px; height: 261px; }
+#cta { position: absolute; left: 0; top: 1130px; width: 1080px; height: 640px; }
+#button { position: absolute; left: 130px; top: 282px; width: 820px; height: 140px; border-radius: 70px; background: var(--green); color: #fff; font-size: 43px; font-weight: 600; line-height: 140px; text-align: center; letter-spacing: -.01em; }
+#note { position: absolute; left: 90px; top: 456px; width: 900px; text-align: center; font-size: 34px; font-weight: 500; color: #4B453D; }
+</style>
+</head>
+<body>
+<div id="root" data-composition-id="main" data-start="0" data-duration="40" data-width="1080" data-height="1920" data-fps="30">
+  <canvas id="ink" width="1080" height="1920"></canvas>
+  <div id="photo"><img id="pic" src="assets/fondatrici.jpg" alt="Dalia e Surinay, fondatrici di Casa in Ordine" /></div>
+  <div id="phone">
+    <div id="head"><b>Preventivo gratuito</b><span id="stepn">Passo 1 di 3</span></div>
+    <div id="track"><div id="bar"></div></div>
+    <div class="s" id="s1">
+      <h2>Quale zona desideri far rifiorire?</h2>
+      <div id="grid">
+        <div class="o" id="z1"><svg viewBox="0 0 32 32" fill="currentColor" class="ico"><rect x="19" y="12" width="2" height="2"/><rect x="11" y="12" width="2" height="2"/><path d="M3 0v32h2v-2h22v2h2V0H3zM5 2h10v22H5V2zM27 28H5v-2h22V28zM27 24H17V2h10V24z"/></svg><span>Armadi</span><div class="ring" id="r1"></div></div>
+        <div class="o"><svg viewBox="0 -1.05 48.095 48.095" fill="currentColor" class="ico"><path d="M9 0A1 1 0 008 1v3.484L1.418 9.186A1 1 0 001 10v4a1 1 0 001 1h22a1 1 0 001-1v-4a1 1 0 00-.418-.814L18 4.486V1a1 1 0 00-1-1H9zm1 2h6v3a1 1 0 00.418.814L23 10.514V13H3v-2.486l6.582-4.7A1 1 0 0010 5V2zM5.5 21c-.654 0-1.202.418-1.408 1H1a1 1 0 00-1 1v22a1 1 0 001 1h46.096a1 1 0 001-1V23a1 1 0 00-1-1H21.908A1.5 1.5 0 0020.5 21h-15zM2 24h22v20H2V24zm24.096 0h20v6h-20v-6zM5 26a1 1 0 00-1 1v14a1 1 0 001 1h16a1 1 0 001-1V27a1 1 0 00-1-1H5zm25 0a1 1 0 100 2h12a1 1 0 100-2H30zM6 28h14v12H6V28zm20.096 4h20v12h-20V32zm3.888 2.986A1 1 0 0029 36v5a1 1 0 102 0v-5a1 1 0 00-1.016-1.014z"/></svg><span>Cucina</span></div>
+        <div class="o"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.92" stroke-miterlimit="10" class="ico"><rect x="2.42" y="13.94" width="19.16" height="6.75" rx="0" ry="0"/><polyline points="4.33 23.52 4.33 22.56 6.25 20.65"/><polyline points="19.67 23.52 19.67 22.56 17.75 20.65"/><path d="M2.42 13.94V3.87A2.39 2.39 0 014.81 1.48a2.39 2.39 0 012.4 2.39V5.31"/><line x1="5.29" y1="5.31" x2="9.13" y2="5.31"/><line x1="0.5" y1="13.94" x2="23.5" y2="13.94"/></svg><span>Bagno</span></div>
+        <div class="o"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" class="ico"><path d="M3 11V7.5A1.5 1.5 0 014.5 6h15A1.5 1.5 0 0121 7.5V11" /><path d="M5 11a2 2 0 00-2 2v4h18v-4a2 2 0 00-2-2 2 2 0 00-2 2v1H7v-1a2 2 0 00-2-2z" /><path d="M6 11V8.5h12V11M4 17v2M20 17v2" /></svg><span>Living e studio</span></div>
+        <div class="o"><svg viewBox="0 0 512 512" fill="currentColor" class="ico"><path d="M456.347 445.216h-16.696V294.955c0-9.22-7.475-16.696-16.696-16.696h-50.087V161.39c0-9.22-7.475-16.696-16.696-16.696H189.217c-9.22 0-16.696 7.475-16.696 16.696v133.565v92.463c-9.831-5.702-21.231-8.984-33.391-8.984V83.477c0-4.429-1.76-8.675-4.891-11.805L67.457 4.889c-6.519-6.519-17.091-6.519-23.611 0s-6.52 17.091 0 23.611l61.893 61.891v297.026c-19.941 11.566-33.391 33.134-33.391 57.799 0 36.824 29.959 66.783 66.783 66.783 24.664 0 46.232-13.45 57.798-33.391h259.419c9.22 0 16.696-7.475 16.696-16.696s-7.476-16.696-16.697-16.696zM139.13 478.607c-18.412 0-33.391-14.979-33.391-33.391s14.979-33.391 33.391-33.391 33.391 14.979 33.391 33.391-14.979 33.391-33.391 33.391zM205.913 178.086h133.565v100.174H205.913V178.086zM406.26 445.216H205.913V311.651h200.348v133.565z"/></svg><span>Trasloco</span></div>
+        <div class="o"><svg viewBox="0 0 512 512" fill="currentColor" class="ico"><path d="M502.691 104.727L258.327 58.182c-1.164 0-2.327 0-4.655 0L9.309 104.727C3.491 105.891 0 110.545 0 116.364v46.545c0 6.982 4.655 11.636 11.636 11.636h23.273v267.636c0 6.982 4.655 11.636 11.636 11.636h302.545c6.982 0 11.636-4.655 11.636-11.636s-4.655-11.636-11.636-11.636H58.182V162.909c0-6.982-4.655-11.636-11.636-11.636H23.273v-25.6L256 81.455l232.727 44.218v25.6h-23.273c-6.982 0-11.636 4.655-11.636 11.636v267.636h-46.545V186.182c0-6.982-4.655-11.636-11.636-11.636H116.364c-6.982 0-11.636 4.655-11.636 11.636v209.455c0 6.982 4.655 11.636 11.636 11.636S128 402.618 128 395.636V197.818h256v244.364c0 6.982 4.655 11.636 11.636 11.636h69.818c6.982 0 11.636-4.655 11.636-11.636V174.545h23.273c6.982 0 11.636-4.655 11.636-11.636v-46.545C512 110.545 508.509 105.891 502.691 104.727z"/><path d="M349.091 372.364H162.909c-6.982 0-11.636 4.655-11.636 11.636s4.655 11.636 11.636 11.636h186.182c6.982 0 11.636-4.655 11.636-11.636s-4.655-11.636-11.636-11.636z"/><path d="M349.091 279.273H162.909c-6.982 0-11.636 4.655-11.636 11.636s4.655 11.636 11.636 11.636h186.182c6.982 0 11.636-4.655 11.636-11.636s-4.655-11.636-11.636-11.636z"/><path d="M349.091 325.818H162.909c-6.982 0-11.636 4.655-11.636 11.636 0 6.982 4.655 11.636 11.636 11.636h186.182c6.982 0 11.636-4.655 11.636-11.636 0-6.982-4.655-11.636-11.636-11.636z"/><path d="M349.091 232.727H162.909c-6.982 0-11.636 4.655-11.636 11.636S155.927 256 162.909 256h186.182c6.982 0 11.636-4.655 11.636-11.636s-4.655-11.636-11.636-11.636z"/></svg><span>Garage e cantina</span></div>
+      </div>
+    </div>
+    <div class="s" id="s2">
+      <h2>Com'è il tuo guardaroba?</h2>
+      <div class="o">Armadio standard<small>2-4 ante</small></div>
+      <div class="o" id="o2">Armadio grande<small>6+ ante o ante scorrevoli</small><div class="ring" id="r2"></div></div>
+      <div class="o">Cabina armadio<small>completa</small></div>
+    </div>
+    <div class="s" id="s3">
+      <h2>La tua stima, subito</h2>
+      <div id="price"><i>€</i><span id="eur">160</span></div>
+      <div id="d1"><b>Esempio, stima indicativa</b>Armadio grande, cambio stagione, accumulo medio</div>
+      <div id="d2">Preventivo dettagliato entro 24 ore</div>
+    </div>
+  </div>
+  <div class="w" id="w1" style="top:290px;font-size:176px">Dove l'avrò messo?</div>
+  <div class="w" id="w2" style="top:290px;font-size:164px">Il disordine pesa.</div>
+  <div class="w g" id="w3" style="top:340px;font-size:200px">Respira.</div>
+  <div class="w g" id="w4" style="top:300px;font-size:140px">L'ordine lo portiamo noi.</div>
+  <div class="w g" id="w5" style="top:300px;font-size:132px">Armadi, cucine, bagni, traslochi.</div>
+  <div class="w g" id="w6" style="top:1090px;font-size:90px">Siamo Dalia e Surinay,</div>
+  <div class="w" id="w6b" style="top:1178px;font-size:64px">professional organizer a Roma</div>
+  <img id="logo" src="assets/logo.png" alt="Casa in Ordine" />
+  <div id="cta">
+    <div class="w g" id="w7" style="top:8px;font-size:126px">Preventivo gratuito</div>
+    <div class="w" id="w7b" style="top:138px;font-size:96px">e senza impegno</div>
+    <div id="button">casainordine.com/preventivo</div>
+    <div id="note">Decluttering e home organizing a Roma</div>
+  </div>
+  <audio id="sound" src="audio/colonna-sonora.m4a" data-start="0" data-duration="40" data-track-index="1" data-volume="1"></audio>
+</div>
+<script src="line.js"></script>
+<script src="film.js"></script>
+<script>
+  // GSAP only carries the clock: the setter draws whatever frame is sought.
+  let now = 0;
+  const clock = { get t() { return now; }, set t(v) { now = v; window.renderFilm(v); } };
+  const tl = gsap.timeline({ paused: true });
+  tl.fromTo(clock, { t: 0 }, { t: 40, duration: 40, ease: "none" }, 0);
+  window.__timelines = window.__timelines || {};
+  window.__timelines["main"] = tl;
+  window.renderFilm(0);
+</script>
+</body>
+</html>
