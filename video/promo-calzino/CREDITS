@@ -1,0 +1,10 @@
+Logo: Casa in Ordine.
+Music and sound effects: original, written in mix.py.
+Instruments (all CC0 1.0)
+  Electric bass, clean electric guitar: FreePats project, freepats.zenvoid.org
+  Upright piano, trumpet, trombone: VSCO 2 Community Edition, Versilian Studios
+  Marimba, vibraphone, glockenspiel, claps: Versilian Community Sample Library, VCSL
+Fonts: Montserrat (SIL Open Font License 1.1), github.com/google/fonts
+Style guide, sampler and foley tools: Lemo-Opuscar (code MIT), github.com/lemomo-ai/lemo-opuscar
+Renderer: HyperFrames, github.com/heygen-com/hyperframes
+Animation clock: GSAP (GreenSock standard licence), gsap.com
