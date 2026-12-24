@@ -21,20 +21,20 @@
   SHOTS.forEach((s, i) => { if (i) add(s[1], 'cut', { i }); });
   // who, what they say (lines), from, to, where the bubble goes, its voice
   const SAY = [
-    ['point', ['Ragazzi!', 'Arrivano OSPITI!'], -1, at(1), 560, 272],
-    ['bandana', ['Stasera?!'], at(1), at(1, 3), 420, 300],
-    ['old', ['Ma avete visto', 'che DISORDINE?'], at(1, 3), at(3), 520, 490],
-    ['baker', ['E io dove li metto', 'TUTTI?'], at(3), at(4), 540, 330],
-    ['bucket', ['Ho solo', 'DUE MANI!'], at(4), at(5), 480, 690],
-    ['washer', ['E i PIATTI', 'chi li lava?'], at(5), at(6, 2), 640, 320],
-    ['yellow', ['Prima il', 'BRINDISI…'], at(6, 2), at(7, 2), 420, 590],
-    ['white', ['…poi si', 'RIORDINA!'], at(7, 2), at(8, 2), 640, 590],
-    ['sleeper', ['Io riordino', 'DOMANI…'], at(8, 2), at(9, 3), 640, 950],
-    ['goose', ['SVEGLIAAA!'], at(9, 3), at(10, 2), 560, 560],
-    ['sheepa', ['Beeeh…', 'che CAOS!'], at(10, 2), at(11, 1), 600, 300],
-    ['sheepb', ['Chiamiamo', 'QUALCUNO?'], at(11, 1), at(12), 560, 560],
-    ['angel', ['Calma, ragazzi.'], at(12), at(13), 540, 1330],
-    ['angel', ["C'è CASA", 'IN ORDINE!'], at(13), at(14), 540, 1330],
+    ['point', ['Ragazzi!', 'Arrivano OSPITI!'], -1, at(1), 540, 340],
+    ['bandana', ['Stasera?!'], at(1), at(1, 3), 540, 340],
+    ['old', ['Ma avete visto', 'che DISORDINE?'], at(1, 3), at(3), 540, 340],
+    ['baker', ['E io dove li metto', 'TUTTI?'], at(3), at(4), 540, 340],
+    ['bucket', ['Ho solo', 'DUE MANI!'], at(4), at(5), 540, 340],
+    ['washer', ['E i PIATTI', 'chi li lava?'], at(5), at(6, 2), 540, 340],
+    ['yellow', ['Prima il', 'BRINDISI…'], at(6, 2), at(7, 2), 540, 340],
+    ['white', ['…poi si', 'RIORDINA!'], at(7, 2), at(8, 2), 540, 340],
+    ['sleeper', ['Io riordino', 'DOMANI…'], at(8, 2), at(9, 3), 540, 340],
+    ['goose', ['SVEGLIAAA!'], at(9, 3), at(10, 2), 540, 340],
+    ['sheepa', ['Beeeh…', 'che CAOS!'], at(10, 2), at(11, 1), 540, 340],
+    ['sheepb', ['Chiamiamo', 'QUALCUNO?'], at(11, 1), at(12), 540, 340],
+    ['angel', ['Calma, ragazzi.'], at(12), at(13), 540, 340],
+    ['angel', ["C'è CASA", 'IN ORDINE!'], at(13), at(14), 540, 340],
   ];
   SAY.forEach(([who, l, t], i) => add(Math.max(t, 0), 'say', { who, n: l.join(' ').length, i }));
   // the tidying: things fly into the box, one a beat third by third

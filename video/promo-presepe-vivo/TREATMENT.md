@@ -17,9 +17,12 @@ up, and the whole nativity says Buon Natale.
 moved or made to speak. Claims are only those of the website: the quote is free
 and without obligation.
 
-**Look.** Stills from the owners' videos and photo, enlarged four times with
-Real-ESRGAN, then cut into paper puppets by `puppets.py`. Clutter, bubbles, box
-and gloves use the website's palette and Montserrat.
+**Look.** The clips are only 480x864, so enlarged statuettes were unreadable.
+The cast is therefore redrawn large in `cast.js`, in the website's style, after
+the real statuettes (same clothes, hats and props). The real nativity stands
+behind them, bright and out of focus (`scenes.py`). The Holy Family is the real
+one: about 16 neighbouring video frames aligned and averaged, enlarged with
+Real-ESRGAN, and shown as a photograph at a size where it stays sharp.
 
 **Sound.** An original tarantella at 132 bpm, in A minor during the mess and A
 major once it is tidy; the greeting plays the same tune slowly. Each statuette

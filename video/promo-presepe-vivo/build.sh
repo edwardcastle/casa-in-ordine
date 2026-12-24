@@ -15,5 +15,5 @@ if [ -n "$LIB" ]; then
   rm audio/raw.wav
 fi
 export HYPERFRAMES_NO_TELEMETRY=1
-npx --yes hyperframes@0.10.66 render --fps 30 --crf 18 --output master.mp4 .
-ffmpeg -v error -y -i master.mp4 -c:v libx264 -preset medium -crf 23 -pix_fmt yuv420p -c:a copy -movflags +faststart casa-in-ordine-presepe-vivo-9x16.mp4
+npx --yes hyperframes@0.10.66 render --fps 30 --crf 12 --output master.mp4 .
+ffmpeg -v error -y -i master.mp4 -c:v libx264 -preset slow -crf 17 -pix_fmt yuv420p -c:a copy -movflags +faststart casa-in-ordine-presepe-vivo-9x16.mp4
