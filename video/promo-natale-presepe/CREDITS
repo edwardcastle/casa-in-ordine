@@ -1,0 +1,15 @@
+Logo and nativity footage: Casa in Ordine.
+Music: "Stille Nacht" (Franz Xaver Gruber, 1818) and "Deck the Halls" (Welsh
+  traditional), both public domain, arranged and played in mix.py.
+Sound effects: original, written in mix.py.
+Instruments (all CC0 1.0)
+  Violins, violas, cellos: VSCO 2 Community Edition; harp: VCSL
+  Double bass: Karoryfer Samples, Sneakybass
+  Upright piano, trumpet, trombone, clarinet, sleigh bells: VSCO 2 Community Edition, Versilian Studios
+  Vibraphone, glockenspiel, marimba, tubular bells, snare, hi-hat, cymbals, claps:
+  Versilian Community Sample Library, VCSL
+  Music box: synthesized (Lemo-Opuscar)
+Fonts: Montserrat (SIL Open Font License 1.1), github.com/google/fonts
+Style guide, sampler and foley tools: Lemo-Opuscar (code MIT), github.com/lemomo-ai/lemo-opuscar
+Renderer: HyperFrames, github.com/heygen-com/hyperframes
+Animation clock: GSAP (GreenSock standard licence), gsap.com
