@@ -1,0 +1,15 @@
+Logo and nativity footage: Casa in Ordine.
+Music and sound effects: original, written in mix.py.
+Instruments (all CC0 1.0)
+  Accordion, ukulele: FreePats
+  Double bass: Karoryfer Samples, Sneakybass
+  Clarinet, flute, oboe, bassoon, trumpet, trombone, tuba, violins, violas,
+  cellos, sleigh bells, tambourine: VSCO 2 Community Edition, Versilian Studios
+  Harp, vibraphone, glockenspiel, marimba, tubular bells, frame drum, claps:
+  Versilian Community Sample Library, VCSL
+  Music box: synthesized (Lemo-Opuscar)
+Still enlargement: Real-ESRGAN general x4v3 (BSD 3-Clause), github.com/xinntao/Real-ESRGAN
+Fonts: Montserrat (SIL Open Font License 1.1), github.com/google/fonts
+Style guide, sampler and foley tools: Lemo-Opuscar (code MIT), github.com/lemomo-ai/lemo-opuscar
+Renderer: HyperFrames, github.com/heygen-com/hyperframes
+Animation clock: GSAP (GreenSock standard licence), gsap.com

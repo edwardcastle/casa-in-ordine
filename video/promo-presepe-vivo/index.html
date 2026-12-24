@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=1080, height=1920" />
+<title>Il presepe vivo — Buon Natale da Casa in Ordine</title>
+<script src="assets/gsap.min.js"></script>
+<style>
+@font-face { font-family: "Montserrat"; src: url("assets/fonts/Montserrat.ttf") format("truetype"); font-weight: 100 900; }
+* { margin: 0; padding: 0; }
+html, body { width: 1080px; height: 1920px; overflow: hidden; background: #F4F1EA; }
+#root { position: relative; width: 1080px; height: 1920px; overflow: hidden; font-family: "Montserrat"; }
+#c { position: absolute; left: 0; top: 0; }
+#store, #warm { position: absolute; left: 0; top: 0; width: 1px; height: 1px; opacity: 0; overflow: hidden; }
+</style>
+</head>
+<body>
+<div id="root" data-composition-id="main" data-start="0" data-duration="48.6364" data-width="1080" data-height="1920" data-fps="30">
+  <div id="store" aria-hidden="true">
+    <img id="logo" src="assets/logo.png" alt="" />
+    <img id="s1" src="assets/scene/1.jpg" alt="" />
+    <img id="s2" src="assets/scene/2.jpg" alt="" />
+    <img id="s3" src="assets/scene/3.jpg" alt="" />
+    <img id="s4" src="assets/scene/4.jpg" alt="" />
+    <img id="s5" src="assets/scene/5.jpg" alt="" />
+    <img id="s6" src="assets/scene/6.jpg" alt="" />
+    <img id="s7" src="assets/scene/7.jpg" alt="" />
+    <img id="p1_point" src="assets/scene/1_point.webp" alt="" />
+    <img id="p1_point_cut" src="assets/scene/1_point_cut.webp" alt="" />
+    <img id="p1_bandana" src="assets/scene/1_bandana.webp" alt="" />
+    <img id="p1_bandana_cut" src="assets/scene/1_bandana_cut.webp" alt="" />
+    <img id="p1_old" src="assets/scene/1_old.webp" alt="" />
+    <img id="p1_old_cut" src="assets/scene/1_old_cut.webp" alt="" />
+    <img id="p2_baker" src="assets/scene/2_baker.webp" alt="" />
+    <img id="p2_baker_cut" src="assets/scene/2_baker_cut.webp" alt="" />
+    <img id="p2_bucket" src="assets/scene/2_bucket.webp" alt="" />
+    <img id="p2_bucket_cut" src="assets/scene/2_bucket_cut.webp" alt="" />
+    <img id="p3_washer" src="assets/scene/3_washer.webp" alt="" />
+    <img id="p3_washer_cut" src="assets/scene/3_washer_cut.webp" alt="" />
+    <img id="p3_swan" src="assets/scene/3_swan.webp" alt="" />
+    <img id="p3_swan_cut" src="assets/scene/3_swan_cut.webp" alt="" />
+    <img id="p3_pigs" src="assets/scene/3_pigs.webp" alt="" />
+    <img id="p3_pigs_cut" src="assets/scene/3_pigs_cut.webp" alt="" />
+    <img id="p4_yellow" src="assets/scene/4_yellow.webp" alt="" />
+    <img id="p4_yellow_cut" src="assets/scene/4_yellow_cut.webp" alt="" />
+    <img id="p4_white" src="assets/scene/4_white.webp" alt="" />
+    <img id="p4_white_cut" src="assets/scene/4_white_cut.webp" alt="" />
+    <img id="p5_sleeper" src="assets/scene/5_sleeper.webp" alt="" />
+    <img id="p5_sleeper_cut" src="assets/scene/5_sleeper_cut.webp" alt="" />
+    <img id="p5_goose" src="assets/scene/5_goose.webp" alt="" />
+    <img id="p5_goose_cut" src="assets/scene/5_goose_cut.webp" alt="" />
+    <img id="p6_sheepa" src="assets/scene/6_sheepa.webp" alt="" />
+    <img id="p6_sheepa_cut" src="assets/scene/6_sheepa_cut.webp" alt="" />
+    <img id="p6_sheepb" src="assets/scene/6_sheepb.webp" alt="" />
+    <img id="p6_sheepb_cut" src="assets/scene/6_sheepb_cut.webp" alt="" />
+    <img id="p7_angel" src="assets/scene/7_angel.webp" alt="" />
+    <img id="p7_angel_cut" src="assets/scene/7_angel_cut.webp" alt="" />
+    <img id="p7_flock" src="assets/scene/7_flock.webp" alt="" />
+    <img id="p7_flock_cut" src="assets/scene/7_flock_cut.webp" alt="" />
+  </div>
+  <span id="warm" aria-hidden="true" style="font-weight:700">à<b style="font-weight:600">È</b></span>
+  <canvas id="c" width="1080" height="1920" data-layout-allow-overflow></canvas>
+  <audio id="sound" src="audio/colonna-sonora.m4a" data-start="0" data-duration="48.6364" data-track-index="1" data-volume="1"></audio>
+</div>
+<script src="timeline.js"></script>
+<script src="assets/scene/puppets.js"></script>
+<script src="kit.js"></script>
+<script src="film.js"></script>
+<script>
+  // GSAP only carries the clock: the setter draws whatever frame is sought.
+  let now = 0, ready = false;
+  const clock = { get t() { return now; }, set t(v) { now = v; if (ready) window.renderFilm(v); } };
+  const tl = gsap.timeline({ paused: true });
+  tl.fromTo(clock, { t: 0 }, { t: 48.6364, duration: 48.6364, ease: "none" }, 0);
+  window.__timelines = window.__timelines || {};
+  window.__timelines["main"] = tl;
+  // Canvas text does not redraw by itself when the font arrives.
+  const redraw = () => { ready = true; window.renderFilm(now); };
+  Promise.all([document.fonts.load("800 100px Montserrat"), ...[...document.querySelectorAll("#store img")].map((i) => i.decode())]).then(redraw);
+</script>
+</body>
+</html>
